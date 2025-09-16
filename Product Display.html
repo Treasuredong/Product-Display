@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品展示</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #2196F3;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .product:hover {
+            transform: translateY(-5px);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .product-info {
+            padding: 15px;
+        }
+        .product h3 {
+            margin-top: 0;
+            color: #2196F3;
+        }
+        .price {
+            font-weight: bold;
+            color: #E91E63;
+            font-size: 1.2em;
+        }
+        .btn {
+            display: inline-block;
+            background: #2196F3;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>我们的产品</h1>
+            <p>高品质，值得信赖</p>
+        </header>
+        
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200" alt="产品1">
+                <div class="product-info">
+                    <h3>智能手表</h3>
+                    <p>功能强大的智能手表，支持健康监测和通知提醒。</p>
+                    <p class="price">¥899</p>
+                    <a href="#" class="btn">立即购买</a>
+                </div>
+            </div>
+            
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200" alt="产品2">
+                <div class="product-info">
+                    <h3>无线耳机</h3>
+                    <p>高品质音质，降噪功能，持久电池续航。</p>
+                    <p class="price">¥699</p>
+                    <a href="#" class="btn">立即购买</a>
+                </div>
+            </div>
+            
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200" alt="产品3">
+                <div class="product-info">
+                    <h3>便携充电宝</h3>
+                    <p>大容量，快速充电，轻薄便携。</p>
+                    <p class="price">¥299</p>
+                    <a href="#" class="btn">立即购买</a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2023 产品展示页面 | 联系我们: 400-123-4567</p>
+        </footer>
+    </div>
+</body>
+</html>
